@@ -120,15 +120,6 @@ This launches Streamlit at [http://localhost:8501](http://localhost:8501).
 
 ---
 
-## 📝 Resume-Ready Highlights
-- Built a **multilingual Document QA system** using **OCR + Retrieval + Generative QA**.  
-- Designed **hybrid retriever** with BM25 (sparse) + FAISS (dense embeddings via MiniLM, 384-d).  
-- Implemented QA with **google/mt5-small** and faithfulness validation with **XLM-RoBERTa-large XNLI**.  
-- Developed **FastAPI backend** and **Streamlit UI** for end-to-end document ingestion and QA.  
-- Achieved **<3s ingestion for single-page PDFs** and **multilingual support (English + Indian languages)**.
-
----
-
 ## 📌 Future Work
 - Fine-tuning MT5 on domain-specific corpora.
 - Support for **batch multi-document ingestion**.
